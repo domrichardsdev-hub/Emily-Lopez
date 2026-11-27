@@ -1,0 +1,6 @@
+{
+  "name": "ClearPoint Lab Testing & Screening Services",
+  "description": "Mobile and on-site DOT/non-DOT drug & alcohol testing, DNA collection, fingerprinting, background checks, and employer compliance services in Omaha, Nebraska.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
